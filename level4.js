@@ -6,7 +6,7 @@ class Level4Engine {
         this.ansSecond = null;
         this.hoveredPoint = null;
         this.mousePos = null;
-        this.instructions = "Click all angles α ∈ [0, 2π) on the unit circle that satisfy the equation (includes sec, csc, cot, and ?? for undefined). Most equations have 2 solutions (some have 1).";
+        this.instructions = "Symbol ?? stands for undefined. \n Click all angles α ∈ [0, 2π) on the unit circle that satisfy the equation (includes sec, csc, cot). Most equations have 2 solutions (some have 1).";
 
         this.game.canvas.addEventListener('mouseleave', () => {
             this.mousePos = null;
